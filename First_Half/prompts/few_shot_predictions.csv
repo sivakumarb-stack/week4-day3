@@ -1,0 +1,41 @@
+Examples,Ticket,Predicted Category,Predicted Priority,Category Correct,Priority Correct,Correct,Tokens,Raw Response
+0,I forgot my password,Unknown,Low,False,False,False,108,Priority: Low
+0,My account has been hacked,Unknown,High,False,True,False,111,Priority: High
+0,I want to update my email address,Unknown,High,False,False,False,111,Priority: High
+0,I was charged twice for my subscription,Unknown,Low,False,False,False,111,Priority: Low
+0,Please send my monthly invoice,Unknown,Low,False,True,False,109,Priority: Low
+0,My refund has not arrived,Unknown,Low,False,False,False,109,Priority: Low
+0,The application crashes every time,Unknown,High,False,True,False,109,Priority: High
+0,The website is loading slowly,Unknown,Low,False,False,False,109,Priority: Low
+0,How can I change the app theme?,Unknown,Low,False,True,False,112,Priority: Low
+0,Payment failed but money was deducted,Unknown,Low,False,False,False,111,Priority: Low
+2,I forgot my password,Unknown,Low,False,False,False,142,Priority: Low
+2,My account has been hacked,Unknown,Low,False,False,False,145,Priority: Low
+2,I want to update my email address,Unknown,High,False,False,False,145,Priority: High
+2,I was charged twice for my subscription,Unknown,Low,False,False,False,145,Priority: Low
+2,Please send my monthly invoice,Unknown,Low,False,True,False,143,Priority: Low
+2,My refund has not arrived,Unknown,Low,False,False,False,143,Priority: Low
+2,The application crashes every time,Unknown,Low,False,False,False,143,Priority: Low
+2,The website is loading slowly,Unknown,Low,False,False,False,143,Priority: Low
+2,How can I change the app theme?,Unknown,Low,False,True,False,146,Priority: Low
+2,Payment failed but money was deducted,Unknown,Low,False,False,False,145,Priority: Low
+3,I forgot my password,Unknown,Unknown,False,False,False,160,Priority
+3,My account has been hacked,Unknown,Unknown,False,False,False,163,Priority
+3,I want to update my email address,Unknown,Unknown,False,False,False,163,Priority
+3,I was charged twice for my subscription,Unknown,Unknown,False,False,False,163,Priority
+3,Please send my monthly invoice,Unknown,Unknown,False,False,False,161,Priority
+3,My refund has not arrived,Unknown,Unknown,False,False,False,161,Priority
+3,The application crashes every time,Unknown,High,False,True,False,163,Priority: High
+3,The website is loading slowly,Unknown,Unknown,False,False,False,161,Priority
+3,How can I change the app theme?,Unknown,High,False,False,False,166,Priority: High
+3,Payment failed but money was deducted,Unknown,Unknown,False,False,False,163,Priority
+5,I forgot my password,Unknown,Unknown,False,False,False,201,Priority
+5,My account has been hacked,Unknown,Unknown,False,False,False,204,Priority
+5,I want to update my email address,Unknown,Unknown,False,False,False,204,Priority
+5,I was charged twice for my subscription,Unknown,Unknown,False,False,False,204,Priority
+5,Please send my monthly invoice,Unknown,Unknown,False,False,False,202,Priority
+5,My refund has not arrived,Unknown,Unknown,False,False,False,202,Priority
+5,The application crashes every time,Unknown,Low,False,False,False,204,Priority: Low
+5,The website is loading slowly,Unknown,Unknown,False,False,False,202,Priority
+5,How can I change the app theme?,Unknown,Unknown,False,False,False,205,Priority
+5,Payment failed but money was deducted,Unknown,Unknown,False,False,False,204,Priority

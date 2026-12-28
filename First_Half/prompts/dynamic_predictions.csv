@@ -1,0 +1,11 @@
+Ticket,Predicted Category,Predicted Priority,Correct,Tokens
+I forgot my password,Unknown,High,False,163
+My account has been hacked,Unknown,Low,False,166
+I want to update my email address,Unknown,High,False,166
+I was charged twice for my subscription,Unknown,Low,False,165
+Please send my monthly invoice,Unknown,Unknown,False,164
+My refund has not arrived,Unknown,Unknown,False,161
+The application crashes every time,Unknown,High,False,167
+The website is loading slowly,Unknown,Unknown,False,165
+How can I change the app theme?,Unknown,Low,False,169
+Payment failed but money was deducted,Unknown,Unknown,False,167

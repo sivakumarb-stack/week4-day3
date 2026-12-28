@@ -1,0 +1,6 @@
+Examples,Accuracy,Tokens_per_call
+0-shot,0.0,110.0
+2-shot,0.0,144.0
+3-shot,0.0,162.4
+5-shot,0.0,203.2
+Dynamic 3-shot,0.0,165.3

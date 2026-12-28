@@ -1,0 +1,31 @@
+Version,Ticket,Actual Category,Predicted Category,Actual Priority,Predicted Priority,Raw Response,Category Correct,Priority Correct,Both Correct
+v1,I forgot my password,Account,Unknown,Medium,Low,Priority: Low,False,False,False
+v1,My account has been hacked,Account,Unknown,High,High,Priority: High,False,True,False
+v1,I want to update my email address,Account,Unknown,Low,High,Priority: High,False,False,False
+v1,I was charged twice for my subscription,Billing,Unknown,High,Low,Priority: Low,False,False,False
+v1,Please send my monthly invoice,Billing,Unknown,Low,Low,Priority: Low,False,True,False
+v1,My refund has not arrived,Billing,Unknown,Medium,Low,Priority: Low,False,False,False
+v1,The application crashes every time,Technical,Unknown,High,High,Priority: High,False,True,False
+v1,The website is loading slowly,Technical,Unknown,Medium,Low,Priority: Low,False,False,False
+v1,How can I change the app theme?,Technical,Unknown,Low,Low,Priority: Low,False,True,False
+v1,Payment failed but money was deducted,Billing,Unknown,High,Low,Priority: Low,False,False,False
+v2,I forgot my password,Account,Account,Medium,Unknown,Account,True,False,False
+v2,My account has been hacked,Account,Account,High,Unknown,Account,True,False,False
+v2,I want to update my email address,Account,Unknown,Low,Low,Priorities: Low,False,True,False
+v2,I was charged twice for my subscription,Billing,Account,High,Unknown,Account,False,False,False
+v2,Please send my monthly invoice,Billing,Account,Low,Unknown,Account,False,False,False
+v2,My refund has not arrived,Billing,Unknown,Medium,Low,Priorities: Low,False,False,False
+v2,The application crashes every time,Technical,Unknown,High,Low,Priorities: Low,False,False,False
+v2,The website is loading slowly,Technical,Unknown,Medium,Low,Priorities: Low,False,False,False
+v2,How can I change the app theme?,Technical,Account,Low,Unknown,Account,False,False,False
+v2,Payment failed but money was deducted,Billing,Unknown,High,Low,Priorities: Low,False,False,False
+v3,I forgot my password,Account,Unknown,Medium,Unknown,priority,False,False,False
+v3,My account has been hacked,Account,Unknown,High,Unknown,priority,False,False,False
+v3,I want to update my email address,Account,Unknown,Low,Unknown,priority,False,False,False
+v3,I was charged twice for my subscription,Billing,Unknown,High,Unknown,priority,False,False,False
+v3,Please send my monthly invoice,Billing,Unknown,Low,Unknown,priority,False,False,False
+v3,My refund has not arrived,Billing,Unknown,Medium,Unknown,priority,False,False,False
+v3,The application crashes every time,Technical,Unknown,High,Unknown,priority,False,False,False
+v3,The website is loading slowly,Technical,Unknown,Medium,Unknown,priority,False,False,False
+v3,How can I change the app theme?,Technical,Unknown,Low,Unknown,priority,False,False,False
+v3,Payment failed but money was deducted,Billing,Unknown,High,Unknown,priority,False,False,False
