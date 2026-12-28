@@ -1,0 +1,4 @@
+Task,Temperature,Top_p,Reason
+Extraction,0.0,1.0,Consistent and structured output
+Summarisation,0.3,0.9,Controlled and coherent responses
+Brainstorming,0.9,0.95,Creative and diverse ideas

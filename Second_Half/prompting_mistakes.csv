@@ -1,0 +1,6 @@
+Mistake,Bad_Prompt,Improved_Prompt,Bad_Response,Improved_Response
+Vague instruction,Explain AI,Explain artificial intelligence in three simple sentences for a beginner.,a systyrofoam,Artificial intelligence is a tool used to measure the size of a machine.
+Missing context,Classify this,"Classify this customer ticket as Account, Billing or Technical: I forgot my password.",list of cities,Technical: I forgot my password.
+Missing output format,Extract resume details,"Extract name, skills and years of experience from this resume: Ravi has 3 years of Python experience. Return JSON only.",- a resume,Ravi is a Python developer.
+Missing examples,Classify: I cannot log in.,"Classify as Account, Billing or Technical. Example: Forgot password -> Account. Example: Incorrect invoice -> Billing. Classify: I cannot log in.",No,Technical
+Conflicting instructions,Explain AI in one word and five sentences.,Explain AI in one simple sentence.,a symphony,a symphony is a symphony
